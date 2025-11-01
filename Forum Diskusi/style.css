@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa; /*Warna latar belakang halaman*/
+  color: #fffbfb;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex; /*Bikin navbar jadi sejajar*/
+  justify-content: space-between; /*Biar ada jarak di antara elemen*/
+  align-items: center; /*Biar rata tengah secara vertikal*/
+  padding: 20px 60px; /*Beri jarak di dalam navbar*/
+  background: #1c3d54;/*Warna latar navbar*/
+  box-shadow: 0 2px 5px rgba(24, 118, 213, 0.1); /*Beri bayangan halus di bawah navbar*/
+  position: sticky; /*Biar navbar tetap di atas saat di scroll*/
+  top: 0; /*Posisi tetap di atas*/
+  z-index: 10; /*Biar navbar di atas elemen lain*/
+}
+
+.logo {
+  font-size: 22px; /*Ukuran font logo*/
+  font-weight: 700; /*Bold font/*
+  color: #333 /*Warna teks logo*/
+}
+
+.logo span { /*Bagian span di dalam logo*/
+  color: #fffffffd; /*Warna berbeda untuk menonjolkan laman yang sedang dikunjungi*/
+}
+
+.nav-links { /*Daftar navigasi*/
+  display: flex; /*Bikin menu sejajar*/
+  gap: 30px; /*Jarak antar menu*/
+  align-items: center; /*Rata tengah secara vertikal*/
+}
+
+.nav-links a {
+  text-decoration:none; /*Hapus garis bawah pada link*/
+  color: #eee7e7; /*Warna teks menu*/
+  font-weight: 300; /*Tebalkan font sedikit*/
+  transition: 0.3s; /*Animasi transisi halus saat beralih ke menu lain*/
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff72; /*Warna saat menu aktif*/
+}
+
+.btn-login {
+  background: #1a1d1b; 
+  color: #bfeac9 !important;
+  padding: 7px 14px; /*Beri jarak di dalam tombol*/
+  border-radius: 8px; /*Buat sudut tombol membulat*/
+  font-weight: 600; 
+}
+
+/* HERO */
+.hero {
+  display: grid; /*Bikin layout grid untuk hero section*/
+  grid-template-columns: 3fr 1.7fr; /*Dua kolom dengan rasio lebar berbeda*/
+  align-items: center;
+  padding: 40px 50px; /*Beri jarak di dalam hero section*/
+  background: linear-gradient(135deg, #5c9bc7, #ffffff); /*Warna latar hero dengan gradasi*/
+}
+
+.hero-content h1 {
+  font-size: 36px; /*Ukuran font judul*/
+  color: #1f5377;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 30px; /*Jarak bawah paragraf*/
+  color: #555;
+}
+ /*Tombol Mulai Sekarang*/
+.btn-primary {
+  display: inline-block;
+  background: #1b1e1c;
+  color: #fff; 
+  padding: 10px 24px; /*Beri jarak di dalam tombol*/
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+/*Gambar  Forum Diskusi*/
+.diskusi-image img {
+  width: 100%; /*ukuran gambar*/
+  max-width: 400%px; /*Ukuran maksimum gambar*/
+}
+
+/* FITUR */
+.features {
+  text-align: center; /*Rata tengah teks*/
+  padding: 50px 40px; /*Beri jarak di dalam fitur section*/
+  background: linear-gradient(135deg, #94c7fa, #ffffff); /*Warna latar fitur section*/
+}
+
+.features h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #0a3d62;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*Bikin grid yang responsif*/
+  gap: 30px; /*Jarak antar kartu fitur*/
+}
+
+.feature-card {
+  background: #b0cde9;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card img {
+  width: 80px;
+  margin-bottom: 30px;
+  height: 80px; object-fit: contain
+}
+
+.feature-card h3 {
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #0a3d62;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+  font-size: 14px;
+
+  /* Mode Gelap */
+.dark-mode {
+  background: #0e1b25;
+  color: #e2e2e2;
+}
+
+.dark-mode .navbar {
+  background: #000;
+}
+
+.dark-mode .feature-card {
+  background: #193548;
+  color: #f0f0f0;
+}
+
+}
